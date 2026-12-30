@@ -1,7 +1,7 @@
 "use client"
 
 const STATS = [
-  { value: "10+", label: "Live products shipped" },
+  { value: "50+", label: "Live products shipped" },
   { value: "200+", label: "Students trained" },
   { value: "5+", label: "Years building" },
   { value: "UK · US · NG", label: "Clients served" },

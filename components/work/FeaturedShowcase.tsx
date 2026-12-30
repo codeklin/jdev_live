@@ -128,7 +128,7 @@ export default function FeaturedShowcase() {
   return (
     <div
       ref={sectionRef}
-      className="relative overflow-hidden bg-[#0a0a0a] will-change-transform"
+      className="relative overflow-hidden bg-[#0a0a0a]"
       style={{ height: "100vh" }}
     >
       {/* Section Header - sits above the scrolling track */}
