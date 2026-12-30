@@ -201,18 +201,6 @@ export const WORK_ITEMS: WorkItem[] = [
 
   // ── AI & Motion Videos ────────────────────────────────────────────────────
   {
-    id: "portfolio-reel",
-    category: "video",
-    featured: true,
-    title: "Portfolio in Motion",
-    description: "18-second brand motion showcase highlighting end-to-end craft across visual design, conversion copy, and fullstack engineering with Secquiz.",
-    thumbnail: "/videos/portfolio-launch-poster.jpg",
-    videoSrc: "/videos/portfolio-launch.mp4",
-    aspectRatio: "16/9",
-    tags: ["Motion Graphics", "Video Tour", "Brand Identity"],
-  },
-
-  {
     id: "eehu-commercial",
     category: "video",
     featured: true,
@@ -228,7 +216,7 @@ export const WORK_ITEMS: WorkItem[] = [
     category: "video",
     title: "Are You Ready for 2027?",
     description: "A straight-talking short about why most people are sleeping on AI and what you should actually be doing right now to prepare. Featuring an AI clone of me.",
-    thumbnail: "/Stop Just Watching AI. Learn a Skill You Can Sell..jpg",
+    thumbnail: "/ai-2027-short.jpg",
     youtubeId: "aGFTA1E84TI",
     aspectRatio: "9/16",
     tags: ["AI Video", "AI Clone", "Short"],
@@ -264,6 +252,16 @@ export const WORK_ITEMS: WorkItem[] = [
     thumbnail: "/eehu.png",
     liveUrl: "https://eehu.app",
     tags: ["Next.js", "TypeScript", "SaaS"],
+  },
+  {
+    id: "doam",
+    category: "web",
+    featured: true,
+    title: "Do Am",
+    description: "A shared to-do list for the things you must not forget. Keep the next task loud and in front of you, share it with the people helping you, and tick them off one by one.",
+    thumbnail: "/doam.png",
+    liveUrl: "https://doamapp.vercel.app/",
+    tags: ["Next.js", "TypeScript", "Productivity"],
   },
   {
     id: "secquiz",
@@ -344,14 +342,5 @@ export const WORK_ITEMS: WorkItem[] = [
     liveUrl: "https://tizzleshop.com",
     tags: ["WordPress", "WooCommerce", "Multivendor", "PHP"],
   },
-  {
-    id: "dazzling-grit",
-    category: "web",
-    title: "Dazzling Grit",
-    description:
-      "Corporate consulting and advisory website built on WordPress with custom brand architecture, lead capture funnels, and optimized search performance.",
-    thumbnail: "/home.png",
-    liveUrl: "https://dazzlinggrit.com/",
-    tags: ["WordPress", "Custom Design", "SEO", "Lead Gen"],
-  },
+
 ]

@@ -19,6 +19,18 @@ interface ShowcaseProject {
 
 const FEATURED: ShowcaseProject[] = [
   {
+    id: "doam",
+    title: "Do Am",
+    description:
+      "A shared to-do list for the things you must not forget. Keep the next task loud and in front of you, share it with the people helping you, and tick them off one by one.",
+    thumbnail: "/doam.png",
+    liveUrl: "https://doamapp.vercel.app/",
+    tags: ["Next.js", "TypeScript", "Productivity"],
+    accentColor: "#facc15", // yellow-400 matches Do Am brand
+    shadowColor: "#0a0a0a",
+    badgeLabel: "Live Product",
+  },
+  {
     id: "eehu",
     title: "eehu!",
     description:
@@ -26,7 +38,7 @@ const FEATURED: ShowcaseProject[] = [
     thumbnail: "/eehu.png",
     liveUrl: "https://eehu.app",
     tags: ["Next.js", "TypeScript", "SaaS"],
-    accentColor: "#4ade80", // green-400
+    accentColor: "#4ade80",
     shadowColor: "#0a0a0a",
     badgeLabel: "Live Product",
   },
@@ -132,7 +144,7 @@ export default function FeaturedShowcase() {
             </h3>
           </div>
           <p className="hidden sm:block text-xs font-bold text-gray-600 uppercase tracking-widest pb-1">
-            4 Projects
+            5 Projects
           </p>
         </div>
       </div>
