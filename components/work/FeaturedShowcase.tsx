@@ -139,8 +139,8 @@ export default function FeaturedShowcase() {
               Featured Builds
             </p>
             <h3 className="text-2xl sm:text-3xl font-black text-white">
-              Scroll to explore{" "}
-              <span className="text-gray-500">&#8594;</span>
+              Products people actually use.{" "}
+              <span className="text-gray-500">Built and shipped by me.</span>
             </h3>
           </div>
           <p className="hidden sm:block text-xs font-bold text-gray-600 uppercase tracking-widest pb-1">

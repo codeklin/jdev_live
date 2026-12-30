@@ -48,4 +48,20 @@ html {
   .animate-cardIn {
     animation: cardIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee 25s linear infinite;
+  }
+
+  @keyframes pageFadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .animate-pageFadeIn {
+    animation: pageFadeIn 0.35s ease-out forwards;
+  }
 }

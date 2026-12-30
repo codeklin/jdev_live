@@ -35,7 +35,7 @@ const HeroSection = () => {
 
             {/* Bio */}
             <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 max-w-xl leading-relaxed font-medium">
-              Most businesses lose revenue because their brand looks unfinished, their copy misses the mark, or their tech stack cannot keep up. I solve all three: visual design that earns immediate trust, search-driven copy &amp; email flows that convert, and modern engineering across Next.js and WordPress built to scale.
+              Brands that look unfinished, copy that misses, tech that can not keep up. I fix all three, end to end.
             </p>
 
             {/* Cybersecurity callout */}

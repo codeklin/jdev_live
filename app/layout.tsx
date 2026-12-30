@@ -3,6 +3,7 @@ import { Inter } from "next/font/google"
 import Navbar from "../components/Navbar"
 import Footer from "../components/Footer"
 import ThemeWrapper from "../components/ThemeWrapper"
+import PageTransition from "../components/PageTransition"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,7 +32,9 @@ export default function RootLayout({
       <body className={inter.className}>
         <ThemeWrapper>
           <Navbar />
-          {children}
+          <PageTransition>
+            {children}
+          </PageTransition>
           <Footer />
         </ThemeWrapper>
       </body>
