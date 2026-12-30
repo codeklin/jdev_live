@@ -2,6 +2,7 @@ import React from "react"
 import Link from "next/link"
 import { FaXTwitter, FaSquareWhatsapp } from "react-icons/fa6"
 import { AiOutlineGithub, AiOutlineLinkedin } from "react-icons/ai"
+import Logo from "./Logo"
 
 const Footer = () => {
   return (
@@ -11,8 +12,8 @@ const Footer = () => {
 
           {/* Brand */}
           <div>
-            <p className="text-2xl font-black text-white mb-2">{"<J/Dev>"}</p>
-            <p className="text-sm text-gray-400 leading-relaxed max-w-xs">
+            <Logo />
+            <p className="text-sm text-gray-400 leading-relaxed max-w-xs mt-2">
               Designer, developer, and cybersecurity instructor. Building end-to-end digital products from Lagos, Nigeria.
             </p>
             {/* Availability status */}

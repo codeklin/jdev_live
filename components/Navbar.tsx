@@ -4,6 +4,7 @@ import { useTheme } from "next-themes"
 import { usePathname } from "next/navigation"
 import Link from "next/link"
 import { RiMoonFill, RiSunLine } from "react-icons/ri"
+import Logo from "./Logo"
 
 interface NavItem {
   label: string
@@ -57,9 +58,7 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <span className="text-lg font-black tracking-tight text-[#0a0a0a] dark:text-white group-hover:text-[#0d9488] transition-colors">
-              {"<J/Dev>"}
-            </span>
+            <Logo />
             <span className="hidden sm:inline-block text-[9px] font-semibold uppercase tracking-widest text-gray-400 border border-gray-200 dark:border-white/10 rounded px-1.5 py-0.5">
               ESD
             </span>
@@ -157,9 +156,7 @@ export default function Navbar() {
       >
         {/* Header */}
         <div className="flex items-center justify-between px-6 h-16 border-b border-white/10 flex-shrink-0">
-          <span className="text-lg font-black text-white tracking-tight">
-            {"<J/Dev>"}
-          </span>
+          <Logo />
           <button
             onClick={() => setOpen(false)}
             className="w-10 h-10 flex items-center justify-center rounded-xl text-gray-400 hover:text-white hover:bg-white/10 transition-colors"
